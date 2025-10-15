@@ -1,0 +1,58 @@
+FIBONACCI SERIES 
+
+n_terms = int(input("Enter the number of terms: "))
+
+a, b = 0, 1
+
+if n_terms <= 0:
+    print("Please enter a positive integer.")
+else:
+    print("Fibonacci series:")
+    for in range(n_terms):
+        print(a, end=' ')
+        a, b = b, a + b
+
+# ODD EVEN CHECK
+
+num = int(input("Enter the number :"))
+
+if num % 2 == 0:
+    print(num, "is Even")
+    
+else:
+    print(num, "is Odd")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+n_terms = int(input("Enter the number of terms :))
+
+a, b = 0,1
+
+if n_terms <= 0:
+	print("Please Enter the positive integer")
+
+else:
+	print("Fibonacci Series :")
+	for i in range(n_terms):
+		print(a, end' ')
+		a, b = b, a+b

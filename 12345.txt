@@ -1,0 +1,27 @@
+Dangerous Goods	1
+Dangerous Goods	2
+Dangerous Goods	3
+Dangerous Goods	4
+Dangerous Goods	5
+Dangerous Goods	6
+Dangerous Goods	7
+Dangerous Goods	8
+Dangerous Goods	9
+
+
+KeyboardPointer	Dual-pointing
+KeyboardPointer	Mouse
+KeyboardPointer	Pen
+KeyboardPointer	Stylus
+
+
+Keyboard Protection	Rubberized 
+Keyboard Protection	Sealed
+
+
+KeyboardSecurity	Fingerprint reader 
+KeyboardSecurity	SafeScreen
+
+Special Keys	AI Hotkey 
+Special Keys	G-Key 
+Special Keys	Numpad
